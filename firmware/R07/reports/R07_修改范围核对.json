@@ -1,0 +1,9 @@
+{
+  "changed_firmware_files": [
+    "Firmware/Inc/calibration.h",
+    "Firmware/Inc/cargo.h",
+    "Firmware/Src/console.c"
+  ],
+  "change": "five station delays 2000ms -> 1000ms plus revision banner only",
+  "all_other_firmware_identical_to_R06": true
+}

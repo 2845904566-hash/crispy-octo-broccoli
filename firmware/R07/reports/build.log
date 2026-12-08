@@ -1,0 +1,6 @@
+arm-none-eabi-gcc.exe (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       46520 B         2 MB      2.22%
+             RAM:       16952 B       128 KB     12.93%
+   text	   data	    bss	    dec	    hex	filename
+  46036	    476	  16476	  62988	   f60c	build/h743_cargo_r07.elf

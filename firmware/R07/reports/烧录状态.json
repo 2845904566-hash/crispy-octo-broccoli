@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-07T10:04:58.757096+08:00",
+  "revision": "R07",
+  "hex": "C:\\Users\\张\\Desktop\\工程系统设计\\软件调试\\五站推杆抓取_R07_横线后循迹1秒\\build\\h743_cargo_r07.hex",
+  "sha256": "6d2aa2cfd594513c1e2df1629ba7c04f229d9fae036b742aa3717107a6f4a57b",
+  "station_follow_ms": [
+    1000,
+    1000,
+    1000,
+    1000,
+    1000
+  ],
+  "compiled": true,
+  "offline_tests_passed": true,
+  "flash_written": true,
+  "readback_verified": true,
+  "verified_hex_bytes": 46512,
+  "cpu_left_halted": true,
+  "map_tested": false,
+  "flash_record": "C:\\Users\\张\\Desktop\\工程系统设计\\软件调试\\五站推杆抓取_R07_横线后循迹1秒\\reports\\抓取固件烧录记录\\20261207_100347_397317_flash.json"
+}

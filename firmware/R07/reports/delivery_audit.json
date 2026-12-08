@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "date": "2026-12-07",
+  "hardware_run": false,
+  "checks": [
+    "all compiled source hashes",
+    "ELF/HEX/BIN consistency",
+    "Cortex-M7 stack and Reset/SysTick/USART3 vector entries",
+    "39 unique MCU pin signals and D24A firmware/netlist consistency",
+    "five cargo stations, 1s active follow before braking, per-station delay overrides, independent rod times, optional odometry correction, deployment and servo limits",
+    "D24A and chassis regressions",
+    "GUI self-test"
+  ],
+  "binary_bytes": 46520,
+  "stack_address": "0x20020000",
+  "wiring_pdf_sha256": "737eec43348877abdea1e8ee08aa4b35a9710e718031758a452011207c4497ac",
+  "wiring_json_sha256": "694781912677c237fbb4af7e38412b96fb27a087d21cb85b0c6cd6e1763b173a"
+}

@@ -1,0 +1,109 @@
+{
+  "scope": "Native algorithms, console parser and synthetic plant only; no hardware run",
+  "results": [
+    {
+      "test": "test_core",
+      "args": [],
+      "returncode": 0,
+      "output": "PASS 4926 core assertions"
+    },
+    {
+      "test": "test_console",
+      "args": [],
+      "returncode": 0,
+      "output": "PASS console parser: bounds, invalid numbers, state guards, overrun, config and telemetry"
+    },
+    {
+      "test": "test_d24a",
+      "args": [],
+      "returncode": 0,
+      "output": "D24A PASS: common enable, four wheel routing, individual coast, reversal, signs, saturation, invalid command shutdown"
+    },
+    {
+      "test": "test_cargo",
+      "args": [],
+      "returncode": 0,
+      "output": "DELAY PASS: 1s active curved-line following, duplicate marker lock, braking before cargo, zero/per-station delays, clock wrap, loss/stale/ESTOP protections\nSTROKE PASS: independent left/right startup and push/extend timing, verified physical polarities\nCARGO PASS: deployment before drive, interrupted deployment locked, physical left OUT3/4 and right OUT1/2, configurable 1.3s initial and 1.6s inward/outward; five markers, no resume bypass, signed return, clockwise turn, forward drop and left clearance; per-station distances with IR disconnected, low or high; seek timeout; TT stop"
+    },
+    {
+      "test": "sim_route",
+      "args": [
+        "0.183",
+        "1.0"
+      ],
+      "returncode": 0,
+      "output": "SIM PASS lead=0.183 gain=1.00 duration=31.46s markers=5 timed_stops=0 max_error=15.59mm rms=10.32mm max_yaw=0.08deg"
+    },
+    {
+      "test": "sim_route",
+      "args": [
+        "0.120",
+        "0.85"
+      ],
+      "returncode": 0,
+      "output": "SIM PASS lead=0.120 gain=0.85 duration=32.24s markers=5 timed_stops=0 max_error=15.03mm rms=10.13mm max_yaw=0.09deg"
+    },
+    {
+      "test": "sim_route",
+      "args": [
+        "0.183",
+        "1.15"
+      ],
+      "returncode": 0,
+      "output": "SIM PASS lead=0.183 gain=1.15 duration=31.40s markers=5 timed_stops=0 max_error=15.19mm rms=10.24mm max_yaw=0.08deg"
+    },
+    {
+      "test": "test_cargo_calibrated",
+      "args": [],
+      "returncode": 0,
+      "output": "DELAY PASS: 1s active curved-line following, duplicate marker lock, braking before cargo, zero/per-station delays, clock wrap, loss/stale/ESTOP protections\nSTROKE PASS: independent left/right startup and push/extend timing, verified physical polarities\nCARGO PASS: deployment before drive, interrupted deployment locked, physical left OUT3/4 and right OUT1/2, configurable 1.3s initial and 1.6s inward/outward; five markers, no resume bypass, signed return, clockwise turn, forward drop and left clearance; per-station distances with IR disconnected, low or high; seek timeout; TT stop"
+    },
+    {
+      "test": "sim_route_calibrated",
+      "args": [
+        "0.183",
+        "1.0"
+      ],
+      "returncode": 0,
+      "output": "SIM PASS lead=0.183 gain=1.00 duration=40.55s markers=5 timed_stops=4 max_error=18.83mm rms=9.98mm max_yaw=9.44deg"
+    },
+    {
+      "test": "sim_route_calibrated",
+      "args": [
+        "0.120",
+        "0.85"
+      ],
+      "returncode": 0,
+      "output": "SIM PASS lead=0.120 gain=0.85 duration=41.34s markers=5 timed_stops=4 max_error=18.52mm rms=9.82mm max_yaw=9.67deg"
+    },
+    {
+      "test": "sim_route_calibrated",
+      "args": [
+        "0.183",
+        "1.15"
+      ],
+      "returncode": 0,
+      "output": "SIM PASS lead=0.183 gain=1.15 duration=40.42s markers=5 timed_stops=4 max_error=18.89mm rms=10.08mm max_yaw=9.41deg"
+    },
+    {
+      "test": "sim_route_calibrated",
+      "args": [
+        "0.183",
+        "1.0",
+        "0.015"
+      ],
+      "returncode": 0,
+      "output": "SIM PASS lead=0.183 gain=1.00 duration=40.23s markers=5 timed_stops=4 max_error=18.99mm rms=9.45mm max_yaw=2.48deg"
+    },
+    {
+      "test": "actual_compiled_defaults",
+      "returncode": 0,
+      "output": "CONFIG read from actual C calibration: delay 1000ms, offsets 0m, trim 0.020, TT 1300/1600/1600ms"
+    },
+    {
+      "test": "profile_roundtrip",
+      "returncode": 0,
+      "output": "complete firmware CONFIG -> JSON -> C calibration header -> native executable"
+    }
+  ]
+}

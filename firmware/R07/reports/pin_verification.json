@@ -1,0 +1,246 @@
+{
+  "source": "https://github.com/STMicroelectronics/STM32_open_pin_data/blob/master/mcu/STM32H743ZITx.xml",
+  "source_sha256": "ac4c5375cf52cb170e7296442abd7ca7dc9f4926acc98ed2c735fa2b12ef2e68",
+  "scope": "MCU package alternate functions and firmware/netlist consistency; no physical continuity measurement.",
+  "unique_signal_count": 39,
+  "net_count": 87,
+  "checks": [
+    {
+      "pin": "PE9",
+      "signal": "TIM1_CH1",
+      "chip_pad": "60",
+      "pass": true
+    },
+    {
+      "pin": "PD0",
+      "signal": "GPIO",
+      "chip_pad": "114",
+      "pass": true
+    },
+    {
+      "pin": "PD1",
+      "signal": "GPIO",
+      "chip_pad": "115",
+      "pass": true
+    },
+    {
+      "pin": "PE11",
+      "signal": "TIM1_CH2",
+      "chip_pad": "64",
+      "pass": true
+    },
+    {
+      "pin": "PD2",
+      "signal": "GPIO",
+      "chip_pad": "116",
+      "pass": true
+    },
+    {
+      "pin": "PD3",
+      "signal": "GPIO",
+      "chip_pad": "117",
+      "pass": true
+    },
+    {
+      "pin": "PE13",
+      "signal": "TIM1_CH3",
+      "chip_pad": "66",
+      "pass": true
+    },
+    {
+      "pin": "PD4",
+      "signal": "GPIO",
+      "chip_pad": "118",
+      "pass": true
+    },
+    {
+      "pin": "PD5",
+      "signal": "GPIO",
+      "chip_pad": "119",
+      "pass": true
+    },
+    {
+      "pin": "PE14",
+      "signal": "TIM1_CH4",
+      "chip_pad": "67",
+      "pass": true
+    },
+    {
+      "pin": "PD6",
+      "signal": "GPIO",
+      "chip_pad": "122",
+      "pass": true
+    },
+    {
+      "pin": "PD7",
+      "signal": "GPIO",
+      "chip_pad": "123",
+      "pass": true
+    },
+    {
+      "pin": "PE0",
+      "signal": "GPIO",
+      "chip_pad": "141",
+      "pass": true
+    },
+    {
+      "pin": "PA0",
+      "signal": "TIM2_CH1",
+      "chip_pad": "34",
+      "pass": true
+    },
+    {
+      "pin": "PA1",
+      "signal": "TIM2_CH2",
+      "chip_pad": "35",
+      "pass": true
+    },
+    {
+      "pin": "PA6",
+      "signal": "TIM3_CH1",
+      "chip_pad": "42",
+      "pass": true
+    },
+    {
+      "pin": "PA7",
+      "signal": "TIM3_CH2",
+      "chip_pad": "43",
+      "pass": true
+    },
+    {
+      "pin": "PB6",
+      "signal": "TIM4_CH1",
+      "chip_pad": "136",
+      "pass": true
+    },
+    {
+      "pin": "PB7",
+      "signal": "TIM4_CH2",
+      "chip_pad": "137",
+      "pass": true
+    },
+    {
+      "pin": "PC6",
+      "signal": "TIM8_CH1",
+      "chip_pad": "96",
+      "pass": true
+    },
+    {
+      "pin": "PC7",
+      "signal": "TIM8_CH2",
+      "chip_pad": "97",
+      "pass": true
+    },
+    {
+      "pin": "PE4",
+      "signal": "GPIO",
+      "chip_pad": "3",
+      "pass": true
+    },
+    {
+      "pin": "PE5",
+      "signal": "GPIO",
+      "chip_pad": "4",
+      "pass": true
+    },
+    {
+      "pin": "PE6",
+      "signal": "GPIO",
+      "chip_pad": "5",
+      "pass": true
+    },
+    {
+      "pin": "PE7",
+      "signal": "GPIO",
+      "chip_pad": "58",
+      "pass": true
+    },
+    {
+      "pin": "PE2",
+      "signal": "GPIO",
+      "chip_pad": "1",
+      "pass": true
+    },
+    {
+      "pin": "PE3",
+      "signal": "GPIO",
+      "chip_pad": "2",
+      "pass": true
+    },
+    {
+      "pin": "PD8",
+      "signal": "USART3_TX",
+      "chip_pad": "77",
+      "pass": true
+    },
+    {
+      "pin": "PD9",
+      "signal": "USART3_RX",
+      "chip_pad": "78",
+      "pass": true
+    },
+    {
+      "pin": "PA13",
+      "signal": "DEBUG_JTMS-SWDIO",
+      "chip_pad": "105",
+      "pass": true
+    },
+    {
+      "pin": "PA14",
+      "signal": "DEBUG_JTCK-SWCLK",
+      "chip_pad": "109",
+      "pass": true
+    },
+    {
+      "pin": "PB8",
+      "signal": "TIM16_CH1",
+      "chip_pad": "139",
+      "pass": true
+    },
+    {
+      "pin": "PB9",
+      "signal": "TIM17_CH1",
+      "chip_pad": "140",
+      "pass": true
+    },
+    {
+      "pin": "PB14",
+      "signal": "TIM12_CH1",
+      "chip_pad": "75",
+      "pass": true
+    },
+    {
+      "pin": "PB15",
+      "signal": "TIM12_CH2",
+      "chip_pad": "76",
+      "pass": true
+    },
+    {
+      "pin": "PG10",
+      "signal": "GPIO",
+      "chip_pad": "125",
+      "pass": true
+    },
+    {
+      "pin": "PG11",
+      "signal": "GPIO",
+      "chip_pad": "126",
+      "pass": true
+    },
+    {
+      "pin": "PG12",
+      "signal": "GPIO",
+      "chip_pad": "127",
+      "pass": true
+    },
+    {
+      "pin": "PG13",
+      "signal": "GPIO",
+      "chip_pad": "128",
+      "pass": true
+    }
+  ],
+  "code_netlist_match": true,
+  "stby": "PE0 common; PE1 not configured",
+  "hardware_run": false
+}

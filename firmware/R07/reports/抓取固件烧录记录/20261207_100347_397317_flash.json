@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-07T10:03:47.397317+08:00",
+  "mode": "flash",
+  "probe": "B55B5AAE00000000B6B30700",
+  "frequency_hz": 100000,
+  "project": "C:\\Users\\张\\Desktop\\工程系统设计\\软件调试\\五站推杆抓取_R07_横线后循迹1秒",
+  "image_sha256": "6d2aa2cfd594513c1e2df1629ba7c04f229d9fae036b742aa3717107a6f4a57b",
+  "auto_unlock": false,
+  "success": true,
+  "flash_written": true,
+  "device_idcode": "0x20036450",
+  "cpuid": "0x411fc271",
+  "flash_kib": 2048,
+  "backups": [
+    {
+      "address": "0x8000000",
+      "path": "C:\\Users\\张\\Desktop\\工程系统设计\\软件调试\\五站推杆抓取_R07_横线后循迹1秒\\reports\\抓取固件烧录记录\\20261207_100347_397317_before_0x08000000.bin",
+      "sha256": "90dd445cc2dddf2dccf44654d517f381586a4b94d9e76fb124306edd2a8a4851"
+    }
+  ],
+  "verified_hex_bytes": 46512,
+  "cpu_left_halted": true,
+  "reset_requested": false,
+  "finished": "2026-12-07T10:04:38.958615+08:00"
+}

@@ -1,0 +1,17 @@
+PASS 4926 core assertions
+PASS console parser: bounds, invalid numbers, state guards, overrun, config and telemetry
+D24A PASS: common enable, four wheel routing, individual coast, reversal, signs, saturation, invalid command shutdown
+DELAY PASS: 1s active curved-line following, duplicate marker lock, braking before cargo, zero/per-station delays, clock wrap, loss/stale/ESTOP protections
+STROKE PASS: independent left/right startup and push/extend timing, verified physical polarities
+CARGO PASS: deployment before drive, interrupted deployment locked, physical left OUT3/4 and right OUT1/2, configurable 1.3s initial and 1.6s inward/outward; five markers, no resume bypass, signed return, clockwise turn, forward drop and left clearance; per-station distances with IR disconnected, low or high; seek timeout; TT stop
+SIM PASS lead=0.183 gain=1.00 duration=31.46s markers=5 timed_stops=0 max_error=15.59mm rms=10.32mm max_yaw=0.08deg
+SIM PASS lead=0.120 gain=0.85 duration=32.24s markers=5 timed_stops=0 max_error=15.03mm rms=10.13mm max_yaw=0.09deg
+SIM PASS lead=0.183 gain=1.15 duration=31.40s markers=5 timed_stops=0 max_error=15.19mm rms=10.24mm max_yaw=0.08deg
+DELAY PASS: 1s active curved-line following, duplicate marker lock, braking before cargo, zero/per-station delays, clock wrap, loss/stale/ESTOP protections
+STROKE PASS: independent left/right startup and push/extend timing, verified physical polarities
+CARGO PASS: deployment before drive, interrupted deployment locked, physical left OUT3/4 and right OUT1/2, configurable 1.3s initial and 1.6s inward/outward; five markers, no resume bypass, signed return, clockwise turn, forward drop and left clearance; per-station distances with IR disconnected, low or high; seek timeout; TT stop
+SIM PASS lead=0.183 gain=1.00 duration=40.55s markers=5 timed_stops=4 max_error=18.83mm rms=9.98mm max_yaw=9.44deg
+SIM PASS lead=0.120 gain=0.85 duration=41.34s markers=5 timed_stops=4 max_error=18.52mm rms=9.82mm max_yaw=9.67deg
+SIM PASS lead=0.183 gain=1.15 duration=40.42s markers=5 timed_stops=4 max_error=18.89mm rms=10.08mm max_yaw=9.41deg
+SIM PASS lead=0.183 gain=1.00 duration=40.23s markers=5 timed_stops=4 max_error=18.99mm rms=9.45mm max_yaw=2.48deg
+PROFILE ROUNDTRIP PASS

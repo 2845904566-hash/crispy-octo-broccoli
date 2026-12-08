@@ -1,0 +1,47 @@
+--- R06/Firmware/Inc/calibration.h
++++ R07/Firmware/Inc/calibration.h
+@@ -1,4 +1,4 @@
+-/* R06: retain tested wheel CPR/signs; tune station times, rod strokes and yaw trim here. */
++/* R07: retain tested wheel CPR/signs; tune station times, rod strokes and yaw trim here. */
+ #ifndef CALIBRATION_H
+ #define CALIBRATION_H
+ #define CALIBRATION_VALID 1
+@@ -11,11 +11,11 @@
+     (p)->cruise_mps = 0.10f; \
+     (p)->curve_mps = 0.055f; \
+     (p)->forward_yaw_trim = 0.020f; \
+-    (p)->station_follow_ms[0] = 2000u; \
+-    (p)->station_follow_ms[1] = 2000u; \
+-    (p)->station_follow_ms[2] = 2000u; \
+-    (p)->station_follow_ms[3] = 2000u; \
+-    (p)->station_follow_ms[4] = 2000u; \
++    (p)->station_follow_ms[0] = 1000u; \
++    (p)->station_follow_ms[1] = 1000u; \
++    (p)->station_follow_ms[2] = 1000u; \
++    (p)->station_follow_ms[3] = 1000u; \
++    (p)->station_follow_ms[4] = 1000u; \
+     (p)->tt_initial_ms[0] = 1300u; \
+     (p)->tt_initial_ms[1] = 1300u; \
+     (p)->tt_push_ms[0] = 1600u; \
+--- R06/Firmware/Inc/cargo.h
++++ R07/Firmware/Inc/cargo.h
+@@ -18,7 +18,7 @@
+ #define TT_INITIAL_MS         1300u
+ #define TT_PUSH_MS            1600u
+ #define TT_EXTEND_MS          1600u
+-#define STATION_FOLLOW_MS     2000u
++#define STATION_FOLLOW_MS     1000u
+ #define PUSH_DUTY_PERCENT     100u
+ #define LEFT_PUSH_POLARITY    1
+ #define RIGHT_PUSH_POLARITY   (-1)
+--- R06/Firmware/Src/console.c
++++ R07/Firmware/Src/console.c
+@@ -112,7 +112,7 @@
+     board_log("CFG calibrated %u\r\nENDCFG\r\n",r->p.calibrated?1:0);
+ }
+ void console_init(Robot *r){
+-    board_log("\r\nH743 D24A + TT cargo R06 / 2026-12-07\r\nHSI=64MHz PWM=20kHz CONTROL=100Hz GRAY=125Hz\r\n");
++    board_log("\r\nH743 D24A + TT cargo R07 / 2026-12-07\r\nHSI=64MHz PWM=20kHz CONTROL=100Hz GRAY=125Hz\r\n");
+     board_log("BOOT calibrated=%u; power-on auto-start %s.\r\n",r->p.calibrated?1:0,
+               r->power_on_waiting?"armed (3000 ms, confirmed narrow line anywhere)":"disarmed");
+ }

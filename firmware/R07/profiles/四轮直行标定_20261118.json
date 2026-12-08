@@ -1,0 +1,15 @@
+{
+  "calibrated": 1,
+  "cpr_fl": 920.8,
+  "cpr_fr": 913.2,
+  "cpr_rl": 929.8,
+  "cpr_rr": 890.2,
+  "enc_fl": -1,
+  "enc_fr": 1,
+  "enc_rl": -1,
+  "enc_rr": 1,
+  "motor_fl": 1,
+  "motor_fr": 1,
+  "motor_rl": 1,
+  "motor_rr": 1
+}

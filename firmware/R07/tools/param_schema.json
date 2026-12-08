@@ -1,0 +1,347 @@
+[
+  {
+    "key": "wheel_diameter_m",
+    "expr": "wheel_diameter_m",
+    "kind": "f"
+  },
+  {
+    "key": "wheelbase_m",
+    "expr": "wheelbase_m",
+    "kind": "f"
+  },
+  {
+    "key": "track_m",
+    "expr": "track_m",
+    "kind": "f"
+  },
+  {
+    "key": "sensor_pitch_m",
+    "expr": "sensor_pitch_m",
+    "kind": "f"
+  },
+  {
+    "key": "cruise_mps",
+    "expr": "cruise_mps",
+    "kind": "f"
+  },
+  {
+    "key": "curve_mps",
+    "expr": "curve_mps",
+    "kind": "f"
+  },
+  {
+    "key": "wheel_limit_mps",
+    "expr": "wheel_limit_mps",
+    "kind": "f"
+  },
+  {
+    "key": "accel_mps2",
+    "expr": "accel_mps2",
+    "kind": "f"
+  },
+  {
+    "key": "speed_kp",
+    "expr": "speed_kp",
+    "kind": "f"
+  },
+  {
+    "key": "speed_ki",
+    "expr": "speed_ki",
+    "kind": "f"
+  },
+  {
+    "key": "speed_ff",
+    "expr": "speed_ff",
+    "kind": "f"
+  },
+  {
+    "key": "duty_deadzone",
+    "expr": "duty_deadzone",
+    "kind": "f"
+  },
+  {
+    "key": "duty_limit",
+    "expr": "duty_limit",
+    "kind": "f"
+  },
+  {
+    "key": "steer_kp",
+    "expr": "steer_kp",
+    "kind": "f"
+  },
+  {
+    "key": "steer_kd",
+    "expr": "steer_kd",
+    "kind": "f"
+  },
+  {
+    "key": "lateral_kp",
+    "expr": "lateral_kp",
+    "kind": "f"
+  },
+  {
+    "key": "lateral_kd",
+    "expr": "lateral_kd",
+    "kind": "f"
+  },
+  {
+    "key": "yaw_kp",
+    "expr": "yaw_kp",
+    "kind": "f"
+  },
+  {
+    "key": "forward_yaw_trim",
+    "expr": "forward_yaw_trim",
+    "kind": "f"
+  },
+  {
+    "key": "yaw_kd",
+    "expr": "yaw_kd",
+    "kind": "f"
+  },
+  {
+    "key": "omega_limit",
+    "expr": "omega_limit",
+    "kind": "f"
+  },
+  {
+    "key": "cpr_fl",
+    "expr": "cpr[0]",
+    "kind": "f"
+  },
+  {
+    "key": "enc_fl",
+    "expr": "encoder_sign[0]",
+    "kind": "s"
+  },
+  {
+    "key": "motor_fl",
+    "expr": "motor_sign[0]",
+    "kind": "s"
+  },
+  {
+    "key": "cpr_fr",
+    "expr": "cpr[1]",
+    "kind": "f"
+  },
+  {
+    "key": "enc_fr",
+    "expr": "encoder_sign[1]",
+    "kind": "s"
+  },
+  {
+    "key": "motor_fr",
+    "expr": "motor_sign[1]",
+    "kind": "s"
+  },
+  {
+    "key": "cpr_rl",
+    "expr": "cpr[2]",
+    "kind": "f"
+  },
+  {
+    "key": "enc_rl",
+    "expr": "encoder_sign[2]",
+    "kind": "s"
+  },
+  {
+    "key": "motor_rl",
+    "expr": "motor_sign[2]",
+    "kind": "s"
+  },
+  {
+    "key": "cpr_rr",
+    "expr": "cpr[3]",
+    "kind": "f"
+  },
+  {
+    "key": "enc_rr",
+    "expr": "encoder_sign[3]",
+    "kind": "s"
+  },
+  {
+    "key": "motor_rr",
+    "expr": "motor_sign[3]",
+    "kind": "s"
+  },
+  {
+    "key": "lost_search_ms",
+    "expr": "lost_search_ms",
+    "kind": "u"
+  },
+  {
+    "key": "wide_timeout_ms",
+    "expr": "wide_timeout_ms",
+    "kind": "u"
+  },
+  {
+    "key": "run_timeout_ms",
+    "expr": "run_timeout_ms",
+    "kind": "u"
+  },
+  {
+    "key": "gray_black_level",
+    "expr": "gray_black_level",
+    "kind": "b"
+  },
+  {
+    "key": "gray_reverse",
+    "expr": "gray_reverse",
+    "kind": "b"
+  },
+  {
+    "key": "wide_count",
+    "expr": "wide_count",
+    "kind": "b"
+  },
+  {
+    "key": "marker_min_black",
+    "expr": "marker_min_black",
+    "kind": "b"
+  },
+  {
+    "key": "marker_confirm_frames",
+    "expr": "marker_confirm_frames",
+    "kind": "b"
+  },
+  {
+    "key": "track_mode",
+    "expr": "track_mode",
+    "kind": "e"
+  },
+  {
+    "key": "stop_at_markers",
+    "expr": "stop_at_markers",
+    "kind": "B"
+  },
+  {
+    "key": "finish_black_ms",
+    "expr": "finish_black_ms",
+    "kind": "u"
+  },
+  {
+    "key": "station_pause_ms",
+    "expr": "station_pause_ms",
+    "kind": "u"
+  },
+  {
+    "key": "station_offset_1",
+    "expr": "station_offset_m[0]",
+    "kind": "f"
+  },
+  {
+    "key": "station_offset_2",
+    "expr": "station_offset_m[1]",
+    "kind": "f"
+  },
+  {
+    "key": "station_offset_3",
+    "expr": "station_offset_m[2]",
+    "kind": "f"
+  },
+  {
+    "key": "station_offset_4",
+    "expr": "station_offset_m[3]",
+    "kind": "f"
+  },
+  {
+    "key": "station_offset_5",
+    "expr": "station_offset_m[4]",
+    "kind": "f"
+  },
+  {
+    "key": "finish_after_markers",
+    "expr": "finish_after_markers",
+    "kind": "b"
+  },
+  {
+    "key": "finish_offset_m",
+    "expr": "finish_offset_m",
+    "kind": "f"
+  },
+  {
+    "key": "pickup_m",
+    "expr": "pickup_m",
+    "kind": "f"
+  },
+  {
+    "key": "left_trim_m",
+    "expr": "left_trim_m",
+    "kind": "f"
+  },
+  {
+    "key": "right_trim_m",
+    "expr": "right_trim_m",
+    "kind": "f"
+  },
+  {
+    "key": "drop_m",
+    "expr": "drop_m",
+    "kind": "f"
+  },
+  {
+    "key": "clear_left_m",
+    "expr": "clear_left_m",
+    "kind": "f"
+  },
+  {
+    "key": "fifth_seek_m",
+    "expr": "fifth_seek_m",
+    "kind": "f"
+  },
+  {
+    "key": "station_follow_ms_1",
+    "expr": "station_follow_ms[0]",
+    "kind": "u"
+  },
+  {
+    "key": "station_follow_ms_2",
+    "expr": "station_follow_ms[1]",
+    "kind": "u"
+  },
+  {
+    "key": "station_follow_ms_3",
+    "expr": "station_follow_ms[2]",
+    "kind": "u"
+  },
+  {
+    "key": "station_follow_ms_4",
+    "expr": "station_follow_ms[3]",
+    "kind": "u"
+  },
+  {
+    "key": "station_follow_ms_5",
+    "expr": "station_follow_ms[4]",
+    "kind": "u"
+  },
+  {
+    "key": "tt_initial_ms_left",
+    "expr": "tt_initial_ms[0]",
+    "kind": "u"
+  },
+  {
+    "key": "tt_initial_ms_right",
+    "expr": "tt_initial_ms[1]",
+    "kind": "u"
+  },
+  {
+    "key": "tt_push_ms_left",
+    "expr": "tt_push_ms[0]",
+    "kind": "u"
+  },
+  {
+    "key": "tt_push_ms_right",
+    "expr": "tt_push_ms[1]",
+    "kind": "u"
+  },
+  {
+    "key": "tt_extend_ms_left",
+    "expr": "tt_extend_ms[0]",
+    "kind": "u"
+  },
+  {
+    "key": "tt_extend_ms_right",
+    "expr": "tt_extend_ms[1]",
+    "kind": "u"
+  }
+]
