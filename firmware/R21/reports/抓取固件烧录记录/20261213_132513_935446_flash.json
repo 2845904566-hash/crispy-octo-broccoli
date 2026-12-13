@@ -1,0 +1,25 @@
+{
+  "time": "2026-12-13T13:25:13.935446+08:00",
+  "mode": "flash",
+  "probe": "B55B5AAE00000000B6B30700",
+  "frequency_hz": 100000,
+  "project": "C:\\Users\\张\\Desktop\\工程系统设计\\软件调试\\五站推杆抓取_R21_推杆标定与卸货15cm_20261213",
+  "image_sha256": "23321557baaee3d10c4aa8fb1fa33b66981033a5bcadd4da52c9622c7ae4cd63",
+  "auto_unlock": false,
+  "success": true,
+  "flash_written": true,
+  "device_idcode": "0x20036450",
+  "cpuid": "0x411fc271",
+  "flash_kib": 2048,
+  "backups": [
+    {
+      "address": "0x8000000",
+      "path": "C:\\Users\\张\\Desktop\\工程系统设计\\软件调试\\五站推杆抓取_R21_推杆标定与卸货15cm_20261213\\reports\\抓取固件烧录记录\\20261213_132513_935446_before_0x08000000.bin",
+      "sha256": "317295b997487f231c22bec435975f4d1efca6fb9f7728879a6a898b6e4f6a9a"
+    }
+  ],
+  "verified_hex_bytes": 47840,
+  "cpu_left_halted": true,
+  "reset_requested": false,
+  "finished": "2026-12-13T13:26:01.654269+08:00"
+}

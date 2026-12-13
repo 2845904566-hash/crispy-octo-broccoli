@@ -1,0 +1,46 @@
+PASS 4926 core assertions
+PASS console parser: bounds, invalid numbers, state guards, overrun, config and telemetry
+D24A PASS: common enable, four wheel routing, individual coast, reversal, signs, saturation, invalid command shutdown
+EXTRA PASS: station 1-4 stop shift, station 5 unchanged, stop/loss/stale/encoder protections
+R18 to R19 0.075m/s: 940 -> 1140 ms, simulated gain 14.99 mm
+FIRST FOUR 0.075m/s: 1000 -> 1140 ms, simulated gain 10.49 mm
+R18 to R19 0.100m/s: 910 -> 1100 ms, simulated gain 19.01 mm
+FIRST FOUR 0.100m/s: 1000 -> 1100 ms, simulated gain 10.01 mm
+R18 to R19 0.140m/s: 880 -> 1080 ms, simulated gain 27.99 mm
+FIRST FOUR 0.140m/s: 1000 -> 1080 ms, simulated gain 11.34 mm
+FIFTH 0.075m/s: brake 800 -> 410 ms, simulated stop 68.4 -> 39.3 mm, advance 29.0 mm
+FIFTH 0.100m/s: brake 800 -> 490 ms, simulated stop 94.6 -> 63.6 mm, advance 31.0 mm
+FIFTH 0.140m/s: brake 800 -> 590 ms, simulated stop 140.6 -> 111.4 mm, advance 29.2 mm
+COLLECTION TIMING PASS: independent timed opening; reverse pause100ms with gate open; close after outward400ms; outward total800ms; final wait100ms
+TURN PASS: R08 observed 85deg; updated factor model gives 90.12deg at the same wheel speed
+EXIT PASS: fast departure works off-line with closed doors; ESTOP, stale sampling and phase timeout disable motors
+DELAY PASS: 1.0s active curved-line following, duplicate marker lock, braking before cargo, zero/per-station delays, clock wrap, loss/stale/ESTOP protections
+STROKE PASS: independent left/right startup and push/extend timing, verified physical polarities
+SERVO PASS: all five pickups, simultaneous unload, OUT1/2 with PB14 right, OUT3/4 with PB15 left, PB15 1150/1100ms and PB14 1000/900ms, left only final 150ms opening and 200ms closing, quiet startup, ESTOP/manual stop/overrun
+CARGO PASS: deployment before drive, interrupted deployment locked, physical left OUT3/4 and right OUT1/2, initial L0.8s/R0.8s; stations 1-4 inward0.8s and return0.8s, fifth left pre-turn outward0.5s and inward1.3s, return0.8s; five markers, no resume bypass, signed return, empirically corrected clockwise turn, 25cm forward, open doors, right outward 0.7s, 15cm left, close doors, fast 30cm forward; per-station distances with IR disconnected, low or high; seek timeout; TT stop
+ROD ONCE PASS: one initial expansion, one independent left and right collection cycle; chassis always zero; finite 15300ms; no repeat after done
+SIM PASS lead=0.183 gain=1.00 duration=31.46s markers=5 timed_stops=0 max_error=15.59mm rms=10.32mm max_yaw=0.08deg
+SIM PASS lead=0.120 gain=0.85 duration=32.24s markers=5 timed_stops=0 max_error=15.03mm rms=10.13mm max_yaw=0.09deg
+SIM PASS lead=0.183 gain=1.15 duration=31.40s markers=5 timed_stops=0 max_error=15.19mm rms=10.24mm max_yaw=0.08deg
+EXTRA PASS: station 1-4 stop shift, station 5 unchanged, stop/loss/stale/encoder protections
+R18 to R19 0.075m/s: 940 -> 1140 ms, simulated gain 14.80 mm
+FIRST FOUR 0.075m/s: 1000 -> 1140 ms, simulated gain 10.43 mm
+R18 to R19 0.100m/s: 900 -> 1110 ms, simulated gain 21.10 mm
+FIRST FOUR 0.100m/s: 1000 -> 1110 ms, simulated gain 11.30 mm
+R18 to R19 0.140m/s: 880 -> 1080 ms, simulated gain 27.97 mm
+FIRST FOUR 0.140m/s: 1000 -> 1080 ms, simulated gain 11.32 mm
+FIFTH 0.075m/s: brake 800 -> 410 ms, simulated stop 68.5 -> 39.3 mm, advance 29.1 mm
+FIFTH 0.100m/s: brake 800 -> 500 ms, simulated stop 94.7 -> 64.9 mm, advance 29.9 mm
+FIFTH 0.140m/s: brake 800 -> 590 ms, simulated stop 140.9 -> 111.5 mm, advance 29.3 mm
+COLLECTION TIMING PASS: independent timed opening; reverse pause100ms with gate open; close after outward400ms; outward total800ms; final wait100ms
+TURN PASS: R08 observed 85deg; updated factor model gives 90.12deg at the same wheel speed
+EXIT PASS: fast departure works off-line with closed doors; ESTOP, stale sampling and phase timeout disable motors
+DELAY PASS: 1.0s active curved-line following, duplicate marker lock, braking before cargo, zero/per-station delays, clock wrap, loss/stale/ESTOP protections
+STROKE PASS: independent left/right startup and push/extend timing, verified physical polarities
+SERVO PASS: all five pickups, simultaneous unload, OUT1/2 with PB14 right, OUT3/4 with PB15 left, PB15 1150/1100ms and PB14 1000/900ms, left only final 150ms opening and 200ms closing, quiet startup, ESTOP/manual stop/overrun
+CARGO PASS: deployment before drive, interrupted deployment locked, physical left OUT3/4 and right OUT1/2, initial L0.8s/R0.8s; stations 1-4 inward0.8s and return0.8s, fifth left pre-turn outward0.5s and inward1.3s, return0.8s; five markers, no resume bypass, signed return, empirically corrected clockwise turn, 25cm forward, open doors, right outward 0.7s, 15cm left, close doors, fast 30cm forward; per-station distances with IR disconnected, low or high; seek timeout; TT stop
+SIM PASS lead=0.183 gain=1.00 duration=34.77s markers=5 timed_stops=4 max_error=24.26mm rms=13.67mm max_yaw=9.53deg
+SIM PASS lead=0.120 gain=0.85 duration=35.50s markers=5 timed_stops=4 max_error=24.37mm rms=13.88mm max_yaw=9.85deg
+SIM PASS lead=0.183 gain=1.15 duration=34.69s markers=5 timed_stops=4 max_error=24.27mm rms=13.47mm max_yaw=9.59deg
+SIM PASS lead=0.183 gain=1.00 duration=34.68s markers=5 timed_stops=4 max_error=23.26mm rms=13.34mm max_yaw=2.57deg
+PROFILE ROUNDTRIP PASS
