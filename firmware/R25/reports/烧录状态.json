@@ -1,0 +1,26 @@
+{
+  "version": "R25",
+  "compiled": true,
+  "offline_tests_passed": true,
+  "flash_written": false,
+  "vehicle_run": false,
+  "changes_from_R24_ms": {
+    "tt_push_ms_left": [
+      800.0,
+      1000.0
+    ],
+    "tt_push_ms_right": [
+      800.0,
+      1000.0
+    ],
+    "tt_extend_ms_left": [
+      800.0,
+      1000.0
+    ],
+    "tt_extend_ms_right": [
+      800.0,
+      1000.0
+    ]
+  },
+  "image_sha256": "6c0902504b49354a5d9f9b02a70aede740a500160ce8e3821a0b829b85965f5e"
+}
