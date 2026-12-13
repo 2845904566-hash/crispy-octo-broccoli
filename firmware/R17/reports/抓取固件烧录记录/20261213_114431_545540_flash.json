@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-13T11:44:31.545540+08:00",
+  "mode": "flash",
+  "frequency_hz": 100000,
+  "image_sha256": "c69b5250722a7258e4e7ecc028d42121597104bfad44a325c5ab666197831401",
+  "auto_unlock": false,
+  "success": true,
+  "flash_written": true,
+  "device_idcode": "0x20036450",
+  "cpuid": "0x411fc271",
+  "flash_kib": 2048,
+  "verified_hex_bytes": 47536,
+  "cpu_left_halted": true,
+  "reset_requested": false,
+  "finished": "2026-12-13T11:45:19.096830+08:00"
+}
