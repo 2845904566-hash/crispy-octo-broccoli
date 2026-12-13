@@ -1,29 +1,32 @@
 # H743 麦轮循迹与推杆搬运小车
 
-## R21 整车程序 · 2026-12-13
+## R24 整车程序 · 2026-12-13
 
-[完整工程下载](releases/R21_完整交付.zip) · [源码与构建工具](firmware/R21/) · [烧录用 HEX](firmware/R21/build/h743_cargo_r21.hex) · [使用说明](firmware/R21/先读我_成品说明.txt) · [引脚表](firmware/R21/docs/抓取R21_主控引脚汇总.csv)
+[完整工程下载](releases/R24_完整交付.zip) · [源码与构建工具](firmware/R24/) · [烧录用 HEX](firmware/R24/build/h743_cargo_r24.hex) · [使用说明](firmware/R24/先读我_成品说明.txt) · [引脚表](firmware/R24/docs/抓取R24_主控引脚汇总.csv)
 
-R21 已烧录至 STM32H743ZIT6，回读的 47,840 个 HEX 数据字节全部匹配。[烧录记录](firmware/R21/reports/烧录状态.json)、[离线测试](firmware/R21/reports/tests.log)和[交付核对记录](firmware/R21/reports/delivery_audit.json)已归档。双杆外展 0.8 秒和左杆额外外展 0.5 秒已在单独测试中获得观察确认，R21 整车五站带货实测尚待记录。
+R24 已烧录至 STM32H743ZIT6，48,056 个 HEX 数据字节回读一致。主控在校验后保持暂停。已完成离线测试，尚未进行 R24 整车带货实测。
+[烧录记录](firmware/R24/reports/烧录状态.json) · [离线测试](firmware/R24/reports/tests.log) · [交付核对](firmware/R24/reports/delivery_audit.json)
 
-**上电等待 3 秒后推杆自动展开，识别到稳定循迹线后起步。** 测试前先断电，拔下 ST-LINK，恢复两杆至标记的收缩基准、双门关闭，并确认运动空间。PE2 急停。烧录时隔离四轮、推杆和舵机动力，保留主控供电、ST-LINK 和共地。
+**上电等待 3 秒后双杆自动展开，循迹线稳定后起步。** 断电后拔下 ST-LINK，把两杆收回标记处并关好双门。确认齿条行程、转弯和卸货区域无遮挡后再上电。PE2 急停。重新烧录时隔离四轮、两只 TT 和舵机动力，保留主控供电、ST-LINK 和共地。
 
-### 运动参数
+### 从起点到卸货
 
-| 动作 | R21 设置 |
+| 阶段 | R24 动作 |
 |---|---|
-| 首次双杆展开 | 0.8 秒 |
-| 前四站单侧推入 / 回展 | 0.8 秒 / 0.8 秒 |
-| 第五站转弯前 | 左杆额外外展 0.5 秒，停杆后顺时针转向 |
-| 第五站推入 / 回展 | 1.3 秒 / 0.8 秒，回到普通展开位置 |
-| 换向等待 | 0.1 秒 |
-| 收料关门 | 回展开始 0.4 秒后启动关门，回展到时停杆，等关门结束后再等待 0.1 秒 |
-| 前四站停车 | 确认横线后继续循迹 1.0 秒，再循迹前进 1 cm 后减速停车 |
-| 第五站停车 | 保留 0.8 秒基准，按编码器车速估算提前约 3 cm 刹车 |
-| 卸货路径 | 收完第五块前行 25 cm，双门打开，右杆单独外展共 0.7 秒，停杆后左移 15 cm，双门关闭，再前行 30 cm |
-| 目标速度 | 循迹直线 14 cm/s、弯道 7.5 cm/s，卸货前行及左移 10 cm/s，最后前行 25 cm/s |
+| 首次展开 | 双杆同时向外 1.0 秒，比 R23 多 0.2 秒 |
+| 前四站停车 | 确认横线后循迹 1.1 秒，再前进 1 cm 后减速停车。按右、左、右、左收料，不使用红外避障定位 |
+| 单侧收料 | 对应门打开后推入 0.8 秒，停 0.1 秒，回展 0.8 秒。回展开始 0.4 秒后关门，关完再等 0.1 秒 |
+| 第五站转弯前 | 保留 0.8 秒循迹基准，按车速估算提前约 3 cm 刹车。停稳后左杆内收 0.8 秒，停 0.2 秒，连续外展 2.0 秒，停 0.2 秒，再顺时针转向，目标 90° |
+| 第五站收料 | 左门打开，左杆推入 2.0 秒，回展 0.8 秒。换向和关门时序同前四站 |
+| 卸货 | 前进 25 cm 停稳，右杆内收 0.8 秒，双门同时打开，等两门开完，右杆连续外展 3.0 秒，停 0.2 秒 |
+| 驶离 | 左移 20 cm，再快速前进 30 cm 停车。双门保持打开，右杆不自动收回 |
+| 目标速度 | 循迹直线 14 cm/s、弯道 7.5 cm/s，卸货前进及左移 10 cm/s，最后前进 25 cm/s |
 
-推杆和门均无位置反馈，动作时间不能保证固定距离或角度。齿条起点、供电和负载会影响实车行程。每轮测试前恢复标记基准，保留外展和转弯所需空间。
+### 首次试车要看什么
+
+R23 在原位置继续加展，R24 在两次长行程前分别内收一次，再连续外展。2.0 秒和 3.0 秒均为本次外展总时长。推杆没有限位或位置传感器，定时内收无法确认回到标记。电机声时有时无也无法单独判断齿条位置。
+
+首次展开为 1.0 秒，后续内收仍为 0.8 秒。建议先空载观察前四站推入是否到位，再核对第五站左杆和卸货右杆内收终点与标记的偏差，确认外展余量和转弯空间。若顶住、跳齿或有声不动，立即停机。每轮开始前断电复位两杆和双门。
 
 ### 门与推杆接线
 
@@ -40,16 +43,16 @@ R21 已烧录至 STM32H743ZIT6，回读的 47,840 个 HEX 数据字节全部匹�
 
 在 Windows 下解压完整工程，进入含 `01_build.cmd` 的目录。缺少工具时运行 `setup_tools.ps1`，使用 `01_build.cmd` 编译，`04_test.cmd` 执行离线测试，`02_panel.cmd` 打开调试面板。隔离动力后运行 `03_flash.cmd` 烧录，写入校验后主控保持暂停。
 
-- [循迹、前四站推杆和距离参数](firmware/R21/Firmware/Inc/calibration.h)
-- [第五站及卸货右杆时长](firmware/R21/Firmware/Inc/cargo.h)
-- [舵机标定](firmware/R21/Firmware/Inc/servo_limits.h)
-- [收料与卸货程序](firmware/R21/Firmware/Src/cargo.c)
-- [编译参数快照](firmware/R21/profiles/R21_当前烧录参数.json) · [舵机参数快照](firmware/R21/profiles/R21_servo.json)
+- [循迹、前四站推杆和距离参数](firmware/R24/Firmware/Inc/calibration.h)
+- [第五站及卸货右杆时长](firmware/R24/Firmware/Inc/cargo.h)
+- [舵机标定](firmware/R24/Firmware/Inc/servo_limits.h)
+- [收料与卸货程序](firmware/R24/Firmware/Src/cargo.c)
+- [编译参数快照](firmware/R24/profiles/R24_当前烧录参数.json) · [舵机参数快照](firmware/R24/profiles/R24_servo.json)
 
-第五站推入和回展为独立参数，分别是 `FIFTH_PUSH_MS` 和 `FIFTH_EXTEND_MS`。卸货右杆的 `DROP_RIGHT_EXTRA_OUT_MS` 为总时长 700 ms。
+两侧首次展开使用 calibration.h 中的 tt_initial_ms，左右分别为 1000 ms。第五站使用 cargo.h 中的 FIFTH_LEFT_IN_MS、FIFTH_LEFT_OUT_MS、FIFTH_PUSH_MS 和 FIFTH_EXTEND_MS，卸货使用 DROP_RIGHT_IN_MS 和 DROP_RIGHT_OUT_MS。修改源码后需重新编译并测试。
 
 ## 历史资料
 
-[R17 工程](firmware/R17/) · [R17 交付包](releases/R17_完整交付.zip) · [R07 工程](firmware/R07/) · [R07 交付包](releases/R07_完整交付.zip) · [早期图纸和硬件资料](docs/) · [历史归档说明](archives/README.md)
+[R21 工程](firmware/R21/) · [R21 交付包](releases/R21_完整交付.zip) · [R17 工程](firmware/R17/) · [R17 交付包](releases/R17_完整交付.zip) · [R07 工程](firmware/R07/) · [R07 交付包](releases/R07_完整交付.zip) · [早期图纸和硬件资料](docs/) · [历史归档说明](archives/README.md)
 
 2026-12-08 归档清单覆盖 6,759 条原文件路径，保留原结构供恢复使用。旧接线图与动作参数仅适用于对应历史版本。第三方驱动与资料保留原版权及许可证声明。

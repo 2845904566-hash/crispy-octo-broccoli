@@ -1,0 +1,21 @@
+{
+  "version": "R24",
+  "idle": "PWM off",
+  "PB14": {
+    "side": "right",
+    "rod": "OUT1/2",
+    "open_us": 1440,
+    "open_ms": 1000,
+    "close_us": 1560,
+    "close_ms": 900
+  },
+  "PB15": {
+    "side": "left",
+    "rod": "OUT3/4",
+    "open_us": 1560,
+    "open_ms": 1150,
+    "close_us": 1440,
+    "close_ms": 1100
+  },
+  "note": "PB15 timing accepted after single-gate cycle. 500 ms pause for bench observation only. Physical angles have no sensor feedback."
+}

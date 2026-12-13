@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "date": "2026-12-13",
+  "hardware_run": false,
+  "checks": [
+    "all compiled source hashes",
+    "ELF/HEX/BIN consistency",
+    "Cortex-M7 stack and Reset/SysTick/USART3 vector entries",
+    "39 unique MCU pin signals and D24A firmware/netlist consistency",
+    "five cargo stations, stations 1-4 follow 1.1s plus 10mm, fifth 0.8s baseline, 30mm advance on fifth brake, per-station delay overrides, independent rod times, optional odometry correction, deployment and servo limits",
+    "PB14 1440/1560us 1000/900ms, PB15 1560/1440us 1150/1100ms, initial1.0s, first four inward0.8s/outward0.8s, fifth left pre-turn retract0.8s/wait0.2s/outward2.0s/rest0.2s then inward2.0s/outward0.8s, close after 0.4s outward, empirical 85-to-90 correction, 25cm/right-in800ms/open/right-out3000ms/hold200ms/20cm/30cm departure with doors open, off-line exit and emergency shutdown",
+    "D24A and chassis regressions",
+    "GUI self-test"
+  ],
+  "binary_bytes": 48064,
+  "stack_address": "0x20020000",
+  "servo_profile_sha256": "33b610734f2187a63e0447ffa937f149eecd28711b3c38ea54af8a85bcc011ae",
+  "wiring_json_sha256": "694781912677c237fbb4af7e38412b96fb27a087d21cb85b0c6cd6e1763b173a"
+}
